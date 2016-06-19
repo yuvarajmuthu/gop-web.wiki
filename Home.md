@@ -1,3 +1,18 @@
+###**Technologies/Tools used**
+
+Java version => 1.7
+Spring framework / Spring Boot
+
+Neo4j database
+
+**Tools:**
+Eclipse for Java development / similar
+Maven for build management - Java
+
+Github for source control - TortoiseGit or GitHub as client
+
+Neo4j server for database - community edition
+
 **To run the application**
 
 mvn spring-boot:run
