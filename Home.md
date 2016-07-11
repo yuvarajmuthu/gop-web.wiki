@@ -20,6 +20,7 @@ mvn spring-boot:run
 **GET request**
 
 http://localhost:8080/getDistrict
+http://localhost:8080/getDistrict?directions=40.397695,-80.057621
 
 http://localhost:8080/getShape
 
