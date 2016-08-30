@@ -16,17 +16,24 @@ Neo4j server for database - community edition
 **To run the application**
 
 mvn spring-boot:run
-TO RUN DEBUG MODE
+
+TO RUN in DEBUG MODE
+
 mvn spring-boot:run -Drun.jvmArguments="-Xdebug -Xrunjdwp:transport=dt_socket,server=y,suspend=y,address=5005"
 
 **GET request**
 
 http://localhost:8080/getDistrict
+
 http://localhost:8080/getDistrict?directions=40.397695,-80.057621
 
 http://localhost:8080/getShape
 
 http://localhost:8080/getLatAndLong
+
+http://localhost:8080/sunlight/getBoundaryId
+
+http://localhost:8080/sunlight/getBoundaries
 
 http://localhost:8080/party/getParty/{partyName}
 
