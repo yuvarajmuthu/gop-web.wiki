@@ -16,6 +16,8 @@ Neo4j server for database - community edition
 **To run the application**
 
 mvn spring-boot:run
+TO RUN DEBUG MODE
+mvn spring-boot:run -Drun.jvmArguments="-Xdebug -Xrunjdwp:transport=dt_socket,server=y,suspend=y,address=5005"
 
 **GET request**
 
