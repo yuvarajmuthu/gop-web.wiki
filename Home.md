@@ -13,6 +13,11 @@ Github for source control - TortoiseGit or GitHub as client
 
 Neo4j server for database - community edition
 
+When connect to Neo4J from Spring, you may encounter Unauthroized exception. For this, set the below in neo4j-server.properties. You can find this file in Run Neo4J Community Edition -> options (It's on the left bottom in pop up) ->
+
+dbms.security.auth_enabled=false
+
+
 **To run the application**
 
 mvn spring-boot:run
