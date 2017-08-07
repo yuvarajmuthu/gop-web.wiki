@@ -47,6 +47,7 @@ http://localhost:8080/group/getGroup/{groupName}
 http://localhost:8080/position/getPosition/{positionName}
 
 http://localhost:8080/person/getPerson/{firstName}
+http://localhost:8080/user/getUser/yuvaraj001
 
 **POST request**
 
@@ -61,3 +62,5 @@ http://localhost:8080/group/addGroup
 http://localhost:8080/position/addPosition
 
 http://localhost:8080/person/addPerson
+http://localhost:8080/user/addUser
+{"userName":"yuvaraj001","firstName":"yuvaraj","lastName":"muthu","emailId":"yuvaraj001@test.com"}
