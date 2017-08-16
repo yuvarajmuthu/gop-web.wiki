@@ -1,21 +1,15 @@
-###**Technologies/Tools used**
+###**Technologies used**
 
 Java version => 1.7
-Spring framework / Spring Boot
+Spring framework / Spring Boot / Spring Data
+Mongo database (used Neo4j earlier)
 
-Neo4j database
-
-**Tools:**
+###**Tools:**
 Eclipse for Java development / similar
 Maven for build management - Java
-
 Github for source control - TortoiseGit or GitHub as client
+Mongo server for database - community edition (used Neo4j server earlier)
 
-Neo4j server for database - community edition
-
-When connect to Neo4J from Spring, you may encounter Unauthroized exception. For this, set the below in neo4j-server.properties. You can find this file in Run Neo4J Community Edition -> options (It's on the left bottom in pop up) ->
-
-dbms.security.auth_enabled=false
 
 
 **To run the application**
@@ -25,6 +19,16 @@ mvn spring-boot:run
 TO RUN in DEBUG MODE
 
 mvn spring-boot:run -Drun.jvmArguments="-Xdebug -Xrunjdwp:transport=dt_socket,server=y,suspend=y,address=5005"
+
+Run the following using Restclient
+
+http://localhost:8080/user/addUser
+post operation : {"userName":"yuvaraj001","firstName":"yuvaraj","lastName":"muthu","emailId":"yuvaraj001@test.com"}
+
+
+http://localhost:8080/user/getUser/yuvaraj001 
+get operation
+
 
 **GET request**
 
@@ -64,3 +68,8 @@ http://localhost:8080/position/addPosition
 http://localhost:8080/person/addPerson
 http://localhost:8080/user/addUser
 {"userName":"yuvaraj001","firstName":"yuvaraj","lastName":"muthu","emailId":"yuvaraj001@test.com"}
+
+Troubleshooting:
+When connect to Neo4J from Spring, you may encounter Unauthroized exception. For this, set the below in neo4j-server.properties. You can find this file in Run Neo4J Community Edition -> options (It's on the left bottom in pop up) ->
+
+dbms.security.auth_enabled=false
