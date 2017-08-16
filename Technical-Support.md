@@ -19,3 +19,12 @@ password: changeit
 Reference:
 ----------------
 http://magicmonster.com/kb/prg/java/ssl/pkix_path_building_failed.html
+
+
+
+Troubleshooting: 
+-----------------
+
+When connect to Neo4J from Spring, you may encounter Unauthroized exception. For this, set the below in neo4j-server.properties. You can find this file in Run Neo4J Community Edition -> options (It's on the left bottom in pop up) ->
+
+dbms.security.auth_enabled=false
