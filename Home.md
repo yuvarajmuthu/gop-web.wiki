@@ -23,6 +23,7 @@ mvn spring-boot:run -Drun.jvmArguments="-Xdebug -Xrunjdwp:transport=dt_socket,se
 **Run the following using Restclient**
 
 http://localhost:8080/user/addUser
+
 post operation : {"userName":"yuvaraj001","firstName":"yuvaraj","lastName":"muthu","emailId":"yuvaraj001@test.com"}
 
 
