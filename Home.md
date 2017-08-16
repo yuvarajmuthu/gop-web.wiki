@@ -27,8 +27,9 @@ http://localhost:8080/user/addUser
 post operation : {"userName":"yuvaraj001","firstName":"yuvaraj","lastName":"muthu","emailId":"yuvaraj001@test.com"}
 
 
-http://localhost:8080/user/getUser/yuvaraj001 
 get operation
+
+http://localhost:8080/user/getUser/yuvaraj001 
 
 
 **GET request**
