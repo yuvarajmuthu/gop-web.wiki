@@ -20,7 +20,7 @@ TO RUN in DEBUG MODE
 
 mvn spring-boot:run -Drun.jvmArguments="-Xdebug -Xrunjdwp:transport=dt_socket,server=y,suspend=y,address=5005"
 
-Run the following using Restclient
+**Run the following using Restclient**
 
 http://localhost:8080/user/addUser
 post operation : {"userName":"yuvaraj001","firstName":"yuvaraj","lastName":"muthu","emailId":"yuvaraj001@test.com"}
@@ -69,7 +69,7 @@ http://localhost:8080/person/addPerson
 http://localhost:8080/user/addUser
 {"userName":"yuvaraj001","firstName":"yuvaraj","lastName":"muthu","emailId":"yuvaraj001@test.com"}
 
-Troubleshooting:
+**Troubleshooting:**
 When connect to Neo4J from Spring, you may encounter Unauthroized exception. For this, set the below in neo4j-server.properties. You can find this file in Run Neo4J Community Edition -> options (It's on the left bottom in pop up) ->
 
 dbms.security.auth_enabled=false
